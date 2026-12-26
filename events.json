@@ -1,18 +1,30 @@
 {
   "schema": 1,
-  "updatedAt": "2026-12-25T08:48:28.657Z",
+  "updatedAt": "2026-12-26T06:58:26.192Z",
   "events": [
     {
-      "id": "wiesbaum-frischemarkt-2026-12-25",
-      "title": "Frischemarkt Wiesbaum",
-      "start": "2026-12-25",
-      "end": "2026-12-25",
-      "location": "Wiesbaum, Jugendheim",
-      "category": "Markt",
-      "url": "https://www.gerolsteiner-land.de/veranstaltungen?listpos=1",
-      "description": "Regulärer Freitagstermin laut Tourismuskalender. Wegen Weihnachten unbedingt vorab prüfen.",
-      "time": "16:00–18:00",
-      "status": "check"
+      "id": "wichtelpfad-ulmen-2026-11-28",
+      "title": "Wichtelpfad Ulmen",
+      "start": "2026-11-28",
+      "end": "2027-01-10",
+      "location": "Ulmen, Jungferweiher und Ulmener Maar",
+      "category": "Familie",
+      "url": "https://www.gesundland-vulkaneifel.de/touren/wichtelpfad-ulmen",
+      "description": "Rund 1,8 km lange winterliche Familientour mit kleinen Wichtelhäusern entlang des Weges durch den Maar-Stollen. Wetter und Wegezustand beachten.",
+      "time": "",
+      "status": "confirmed"
+    },
+    {
+      "id": "krippenweg-lutzerath-2026-11-29",
+      "title": "Krippenweg Lutzerath und Driesch",
+      "start": "2026-11-29",
+      "end": "2027-01-10",
+      "location": "Lutzerath und Driesch",
+      "category": "Tradition",
+      "url": "https://www.gesundland-vulkaneifel.de/events/krippenweg-lutzerath-driesch",
+      "description": "Spaziergang zu rund 50 von Einheimischen gestalteten Krippen; Wegplan bei der Tourist-Information erhältlich. Wetter und Wegezustand beachten.",
+      "time": "",
+      "status": "confirmed"
     },
     {
       "id": "drachentoeter-roth-2026-12-26",
@@ -36,6 +48,30 @@
       "url": "https://www.vulkaneifel.de/aktuelles/pressemitteilungen/2026/dezember/sonderoeffnungszeiten-zum-jahreswechsel-im-eifel-vulkanmuseum-daun/",
       "description": "Sonderöffnung während der Weihnachtsferien.",
       "time": "13:00–16:30",
+      "status": "confirmed"
+    },
+    {
+      "id": "waidmannslust-manderscheid-2026-12-26",
+      "title": "Gästewanderung Waidmannslust",
+      "start": "2026-12-26",
+      "end": "2026-12-26",
+      "location": "Manderscheid, Eifelklinik",
+      "category": "Wanderung",
+      "url": "https://www.manderscheid.de/veranstaltungen/2816246/2026/12/26/wanderung-des-eifelvereins-waidmannslust",
+      "description": "Kostenlose geführte Tour (ca. 9 km). Trittsicherheit, Schwindelfreiheit, feste Schuhe und eigene Verpflegung erforderlich; Route wetterabhängig.",
+      "time": "13:00–16:30",
+      "status": "confirmed"
+    },
+    {
+      "id": "sternegucken-hoher-list-2026-12-26",
+      "title": "Sternegucken am Hohen List",
+      "start": "2026-12-26",
+      "end": "2026-12-26",
+      "location": "Schalkenmehren, Observatorium Hoher List",
+      "category": "Kultur",
+      "url": "https://www.rlp-tourismus.com/en/veranstaltung-1/sternegucken-im-winterhalbjahr-hohe/event.html",
+      "description": "Beobachtungsabend mit Teleskopen, bei ungünstigem Wetter alternatives Programm. Anmeldung erforderlich; Eintritt und Verfügbarkeit vorab prüfen.",
+      "time": "20:00",
       "status": "confirmed"
     },
     {
@@ -72,6 +108,18 @@
       "url": "https://www.gerolsteiner-land.de/events/jahresabschluss-wanderung-eifelverein-og-muerlenbach-ev",
       "description": "Gemeinsame etwa neun Kilometer lange Winterwanderung.",
       "time": "13:00",
+      "status": "confirmed"
+    },
+    {
+      "id": "weihnachtspreisskat-manderscheid-2026-12-27",
+      "title": "Großer Weihnachtspreisskat",
+      "start": "2026-12-27",
+      "end": "2026-12-27",
+      "location": "Manderscheid, Kurhaus",
+      "category": "Tradition",
+      "url": "https://www.gesundland-vulkaneifel.de/events/grosser-weihnachtspreisskat-4",
+      "description": "Skatturnier zum zehnjährigen Jubiläum der Vulkanasse Bettenfeld; Teilnahmebedingungen beim Veranstalter prüfen.",
+      "time": "14:30",
       "status": "confirmed"
     },
     {
@@ -183,6 +231,18 @@
       "status": "confirmed"
     },
     {
+      "id": "bleckhausener-muehle-schutz-2027-01-02",
+      "title": "Wanderung Bleckhausener Mühle und Schutz",
+      "start": "2027-01-02",
+      "end": "2027-01-02",
+      "location": "Manderscheid, Eifelklinik",
+      "category": "Wanderung",
+      "url": "https://www.manderscheid.de/veranstaltungen/2816257/2027/01/02/wanderung-des-eifelvereins-bleckhausener-muehle-schutz",
+      "description": "Kostenlose mittelschwere geführte Tour (ca. 13 km). Feste Schuhe und eigene Verpflegung; Route wetterabhängig.",
+      "time": "13:00–17:00",
+      "status": "confirmed"
+    },
+    {
       "id": "erloeserkirche-2027-01-02",
       "title": "Führung Erlöserkirche",
       "start": "2027-01-02",
@@ -192,6 +252,18 @@
       "url": "https://www.gerolsteiner-land.de/veranstaltungen/wunderbare-winterwelt",
       "description": "Winterliche Kirchenführung.",
       "time": "15:00",
+      "status": "confirmed"
+    },
+    {
+      "id": "sternegucken-hoher-list-2027-01-02",
+      "title": "Sternegucken am Hohen List",
+      "start": "2027-01-02",
+      "end": "2027-01-02",
+      "location": "Schalkenmehren, Observatorium Hoher List",
+      "category": "Kultur",
+      "url": "https://www.rlp-tourismus.com/en/veranstaltung-1/sternegucken-im-winterhalbjahr-hohe/event.html",
+      "description": "Beobachtungsabend mit Teleskopen, bei ungünstigem Wetter alternatives Programm. Anmeldung erforderlich; Eintritt und Verfügbarkeit vorab prüfen.",
+      "time": "20:00",
       "status": "confirmed"
     },
     {
@@ -207,6 +279,30 @@
       "status": "confirmed"
     },
     {
+      "id": "rossbach-bleckhausen-2027-01-09",
+      "title": "Wanderung Roßbach und Wacholderheide Bleckhausen",
+      "start": "2027-01-09",
+      "end": "2027-01-09",
+      "location": "Manderscheid, Eifelklinik",
+      "category": "Wanderung",
+      "url": "https://www.manderscheid.de/veranstaltungen/2816266/2027/01/09/wanderung-des-eifelvereins-rossbach-wacholderheide-bleckhausen",
+      "description": "Kostenlose mittelschwere Tour (ca. 11 km), am Lieserpfad teilweise Trittsicherheit nötig. Feste Schuhe und eigene Verpflegung; Route wetterabhängig.",
+      "time": "13:00–16:30",
+      "status": "confirmed"
+    },
+    {
+      "id": "sternegucken-hoher-list-2027-01-09",
+      "title": "Sternegucken am Hohen List",
+      "start": "2027-01-09",
+      "end": "2027-01-09",
+      "location": "Schalkenmehren, Observatorium Hoher List",
+      "category": "Kultur",
+      "url": "https://www.rlp-tourismus.com/en/veranstaltung-1/sternegucken-im-winterhalbjahr-hohe/event.html",
+      "description": "Beobachtungsabend mit Teleskopen, bei ungünstigem Wetter alternatives Programm. Anmeldung erforderlich; Eintritt und Verfügbarkeit vorab prüfen.",
+      "time": "20:00",
+      "status": "confirmed"
+    },
+    {
       "id": "krammarkt-daun-2027-01-13",
       "title": "Krammarkt Daun",
       "start": "2027-01-13",
@@ -219,6 +315,102 @@
       "status": "check"
     },
     {
+      "id": "sternegucken-hoher-list-2027-01-16",
+      "title": "Sternegucken am Hohen List",
+      "start": "2027-01-16",
+      "end": "2027-01-16",
+      "location": "Schalkenmehren, Observatorium Hoher List",
+      "category": "Kultur",
+      "url": "https://www.rlp-tourismus.com/en/veranstaltung-1/sternegucken-im-winterhalbjahr-hohe/event.html",
+      "description": "Beobachtungsabend mit Teleskopen, bei ungünstigem Wetter alternatives Programm. Anmeldung erforderlich; Eintritt und Verfügbarkeit vorab prüfen.",
+      "time": "20:00",
+      "status": "confirmed"
+    },
+    {
+      "id": "sternegucken-hoher-list-2027-01-23",
+      "title": "Sternegucken am Hohen List",
+      "start": "2027-01-23",
+      "end": "2027-01-23",
+      "location": "Schalkenmehren, Observatorium Hoher List",
+      "category": "Kultur",
+      "url": "https://www.rlp-tourismus.com/en/veranstaltung-1/sternegucken-im-winterhalbjahr-hohe/event.html",
+      "description": "Beobachtungsabend mit Teleskopen, bei ungünstigem Wetter alternatives Programm. Anmeldung erforderlich; Eintritt und Verfügbarkeit vorab prüfen.",
+      "time": "20:00",
+      "status": "confirmed"
+    },
+    {
+      "id": "sternegucken-hoher-list-2027-01-30",
+      "title": "Sternegucken am Hohen List",
+      "start": "2027-01-30",
+      "end": "2027-01-30",
+      "location": "Schalkenmehren, Observatorium Hoher List",
+      "category": "Kultur",
+      "url": "https://www.rlp-tourismus.com/en/veranstaltung-1/sternegucken-im-winterhalbjahr-hohe/event.html",
+      "description": "Beobachtungsabend mit Teleskopen, bei ungünstigem Wetter alternatives Programm. Anmeldung erforderlich; Eintritt und Verfügbarkeit vorab prüfen.",
+      "time": "20:00",
+      "status": "confirmed"
+    },
+    {
+      "id": "sternegucken-hoher-list-2027-02-06",
+      "title": "Sternegucken am Hohen List",
+      "start": "2027-02-06",
+      "end": "2027-02-06",
+      "location": "Schalkenmehren, Observatorium Hoher List",
+      "category": "Kultur",
+      "url": "https://www.rlp-tourismus.com/en/veranstaltung-1/sternegucken-im-winterhalbjahr-hohe/event.html",
+      "description": "Beobachtungsabend mit Teleskopen, bei ungünstigem Wetter alternatives Programm. Anmeldung erforderlich; Eintritt und Verfügbarkeit vorab prüfen.",
+      "time": "20:00",
+      "status": "confirmed"
+    },
+    {
+      "id": "sternegucken-hoher-list-2027-02-13",
+      "title": "Sternegucken am Hohen List",
+      "start": "2027-02-13",
+      "end": "2027-02-13",
+      "location": "Schalkenmehren, Observatorium Hoher List",
+      "category": "Kultur",
+      "url": "https://www.rlp-tourismus.com/en/veranstaltung-1/sternegucken-im-winterhalbjahr-hohe/event.html",
+      "description": "Beobachtungsabend mit Teleskopen, bei ungünstigem Wetter alternatives Programm. Anmeldung erforderlich; Eintritt und Verfügbarkeit vorab prüfen.",
+      "time": "20:00",
+      "status": "confirmed"
+    },
+    {
+      "id": "sternegucken-hoher-list-2027-02-20",
+      "title": "Sternegucken am Hohen List",
+      "start": "2027-02-20",
+      "end": "2027-02-20",
+      "location": "Schalkenmehren, Observatorium Hoher List",
+      "category": "Kultur",
+      "url": "https://www.rlp-tourismus.com/en/veranstaltung-1/sternegucken-im-winterhalbjahr-hohe/event.html",
+      "description": "Beobachtungsabend mit Teleskopen, bei ungünstigem Wetter alternatives Programm. Anmeldung erforderlich; Eintritt und Verfügbarkeit vorab prüfen.",
+      "time": "20:00",
+      "status": "confirmed"
+    },
+    {
+      "id": "sternegucken-hoher-list-2027-02-27",
+      "title": "Sternegucken am Hohen List",
+      "start": "2027-02-27",
+      "end": "2027-02-27",
+      "location": "Schalkenmehren, Observatorium Hoher List",
+      "category": "Kultur",
+      "url": "https://www.rlp-tourismus.com/en/veranstaltung-1/sternegucken-im-winterhalbjahr-hohe/event.html",
+      "description": "Beobachtungsabend mit Teleskopen, bei ungünstigem Wetter alternatives Programm. Anmeldung erforderlich; Eintritt und Verfügbarkeit vorab prüfen.",
+      "time": "20:00",
+      "status": "confirmed"
+    },
+    {
+      "id": "sternegucken-hoher-list-2027-03-06",
+      "title": "Sternegucken am Hohen List",
+      "start": "2027-03-06",
+      "end": "2027-03-06",
+      "location": "Schalkenmehren, Observatorium Hoher List",
+      "category": "Kultur",
+      "url": "https://www.rlp-tourismus.com/en/veranstaltung-1/sternegucken-im-winterhalbjahr-hohe/event.html",
+      "description": "Beobachtungsabend mit Teleskopen, bei ungünstigem Wetter alternatives Programm. Anmeldung erforderlich; Eintritt und Verfügbarkeit vorab prüfen.",
+      "time": "20:00",
+      "status": "confirmed"
+    },
+    {
       "id": "fruhlingskirmes-gerolstein-2027-03-12",
       "title": "Frühlingskirmes Gerolstein",
       "start": "2027-03-12",
@@ -228,6 +420,42 @@
       "url": "https://www.geroteam.de/",
       "description": "Am 14. März Shopping-Sonntag.",
       "time": "",
+      "status": "confirmed"
+    },
+    {
+      "id": "sternegucken-hoher-list-2027-03-13",
+      "title": "Sternegucken am Hohen List",
+      "start": "2027-03-13",
+      "end": "2027-03-13",
+      "location": "Schalkenmehren, Observatorium Hoher List",
+      "category": "Kultur",
+      "url": "https://www.rlp-tourismus.com/en/veranstaltung-1/sternegucken-im-winterhalbjahr-hohe/event.html",
+      "description": "Beobachtungsabend mit Teleskopen, bei ungünstigem Wetter alternatives Programm. Anmeldung erforderlich; Eintritt und Verfügbarkeit vorab prüfen.",
+      "time": "20:00",
+      "status": "confirmed"
+    },
+    {
+      "id": "sternegucken-hoher-list-2027-03-20",
+      "title": "Sternegucken am Hohen List",
+      "start": "2027-03-20",
+      "end": "2027-03-20",
+      "location": "Schalkenmehren, Observatorium Hoher List",
+      "category": "Kultur",
+      "url": "https://www.rlp-tourismus.com/en/veranstaltung-1/sternegucken-im-winterhalbjahr-hohe/event.html",
+      "description": "Beobachtungsabend mit Teleskopen, bei ungünstigem Wetter alternatives Programm. Anmeldung erforderlich; Eintritt und Verfügbarkeit vorab prüfen.",
+      "time": "20:00",
+      "status": "confirmed"
+    },
+    {
+      "id": "sternegucken-hoher-list-2027-03-27",
+      "title": "Sternegucken am Hohen List",
+      "start": "2027-03-27",
+      "end": "2027-03-27",
+      "location": "Schalkenmehren, Observatorium Hoher List",
+      "category": "Kultur",
+      "url": "https://www.rlp-tourismus.com/en/veranstaltung-1/sternegucken-im-winterhalbjahr-hohe/event.html",
+      "description": "Beobachtungsabend mit Teleskopen, bei ungünstigem Wetter alternatives Programm. Anmeldung erforderlich; Eintritt und Verfügbarkeit vorab prüfen.",
+      "time": "20:00",
       "status": "confirmed"
     },
     {
