@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updatedAt": "2026-12-27T06:21:05.000Z",
+  "updatedAt": "2026-12-28T06:22:50Z",
   "events": [
     {
       "id": "wichtelpfad-ulmen-2026-11-28",
@@ -39,66 +39,6 @@
       "status": "confirmed"
     },
     {
-      "id": "keltenpfad-2026-12-27",
-      "title": "Spurensuche auf dem Keltenpfad",
-      "start": "2026-12-27",
-      "end": "2026-12-27",
-      "location": "Gerolstein, Jugendherberge",
-      "category": "Wanderung",
-      "url": "https://www.gerolsteiner-land.de/veranstaltungen?listpos=1",
-      "description": "Natur- und Geschichtswanderung; Anmeldung erforderlich.",
-      "time": "10:30",
-      "status": "confirmed"
-    },
-    {
-      "id": "padel-stadtkyll-2026-12-27",
-      "title": "Padelhalle Stadtkyll – Eröffnungsaktion",
-      "start": "2026-12-27",
-      "end": "2026-12-27",
-      "location": "Stadtkyll",
-      "category": "Sport",
-      "url": "https://www.gerolsteiner-land.de/events/soft-opening-event-padelhalle-stadtkyll",
-      "description": "Padel kostenlos ausprobieren; Ausrüstung wird gestellt.",
-      "time": "12:00–16:00",
-      "status": "confirmed"
-    },
-    {
-      "id": "jahresabschluss-muerlenbach-2026-12-27",
-      "title": "Jahresabschluss-Wanderung",
-      "start": "2026-12-27",
-      "end": "2026-12-27",
-      "location": "Mürlenbach, Kyllwiese",
-      "category": "Wanderung",
-      "url": "https://www.gerolsteiner-land.de/events/jahresabschluss-wanderung-eifelverein-og-muerlenbach-ev",
-      "description": "Gemeinsame etwa neun Kilometer lange Winterwanderung.",
-      "time": "13:00",
-      "status": "confirmed"
-    },
-    {
-      "id": "weihnachtspreisskat-manderscheid-2026-12-27",
-      "title": "Großer Weihnachtspreisskat",
-      "start": "2026-12-27",
-      "end": "2026-12-27",
-      "location": "Manderscheid, Kurhaus",
-      "category": "Tradition",
-      "url": "https://www.gesundland-vulkaneifel.de/events/grosser-weihnachtspreisskat-4",
-      "description": "Skatturnier zum zehnjährigen Jubiläum der Vulkanasse Bettenfeld; Teilnahmebedingungen beim Veranstalter prüfen.",
-      "time": "14:30",
-      "status": "confirmed"
-    },
-    {
-      "id": "burg-lissingen-2026-12-27",
-      "title": "Führung durch die Unterburg Lissingen",
-      "start": "2026-12-27",
-      "end": "2026-12-27",
-      "location": "Gerolstein-Lissingen",
-      "category": "Kultur",
-      "url": "https://www.gerolsteiner-land.de/events/burgfuehrung-auf-der-unterburg-lissingen-1",
-      "description": "Historische Burg, Mühle und Ausstellung.",
-      "time": "15:00",
-      "status": "confirmed"
-    },
-    {
       "id": "fackelwanderung-stadtkyll-2026-12-28",
       "title": "Fackelwanderung Stadtkyll",
       "start": "2026-12-28",
@@ -120,6 +60,18 @@
       "url": "https://www.gerolsteiner-land.de/events/winterliche-erlebniswanderung-um-die-gerolsteiner-dolomiten",
       "description": "Geführte Rundwanderung in der Dolomitenlandschaft mit Einkehr.",
       "time": "11:00",
+      "status": "confirmed"
+    },
+    {
+      "id": "ziegenkaese-gillenfeld-2026-12-29",
+      "title": "Hautnah von der Ziege zum Käse",
+      "start": "2026-12-29",
+      "end": "2026-12-29",
+      "location": "Gillenfeld",
+      "category": "Familie",
+      "url": "https://www.ulmen.de/aktuelles/vulkanecho/2026/727-51-2026.pdf?cid=2mz7#page=15",
+      "description": "Einblick in nachhaltige Landnutzung und Käseherstellung.",
+      "time": "15:00",
       "status": "confirmed"
     },
     {
@@ -231,6 +183,18 @@
       "status": "confirmed"
     },
     {
+      "id": "vulkanismus-bad-bertrich-2027-01-02",
+      "title": "Vulkanismus trifft Neuzeit",
+      "start": "2027-01-02",
+      "end": "2027-01-02",
+      "location": "Bad Bertrich, Tourist-Info",
+      "category": "Wanderung",
+      "url": "https://www.ulmen.de/aktuelles/vulkanecho/2026/727-51-2026.pdf?cid=2mz7#page=15",
+      "description": "Geführter Rundgang durch die Vulkanlandschaft. Anmeldung empfohlen.",
+      "time": "13:30",
+      "status": "confirmed"
+    },
+    {
       "id": "erloeserkirche-2027-01-02",
       "title": "Führung Erlöserkirche",
       "start": "2027-01-02",
@@ -279,6 +243,18 @@
       "status": "confirmed"
     },
     {
+      "id": "lavakerze-manderscheid-2027-01-05",
+      "title": "Eifeler Lavakerze selber gießen",
+      "start": "2027-01-05",
+      "end": "2027-01-05",
+      "location": "Manderscheid",
+      "category": "Familie",
+      "url": "https://www.geopark-vulkaneifel.de/images/prospekte/erlebnisprogramm2026-web.pdf#page=11",
+      "description": "Kreatives Erlebnis zur Herstellung einer Lavakerze.",
+      "time": "15:00",
+      "status": "confirmed"
+    },
+    {
       "id": "wochenmarkt-gerolstein-2027-01-09",
       "title": "Gerolsteiner Frische- und Bauernmarkt",
       "start": "2027-01-09",
@@ -303,6 +279,18 @@
       "status": "confirmed"
     },
     {
+      "id": "maar-ausblick-2027-01-09",
+      "title": "Ein fantastischer Ausblick in ein Dorf im Maar",
+      "start": "2027-01-09",
+      "end": "2027-01-09",
+      "location": "Vulkaneifel",
+      "category": "Wanderung",
+      "url": "https://www.geopark-vulkaneifel.de/images/prospekte/erlebnisprogramm2026-web.pdf#page=11",
+      "description": "Naturführung zur Entstehung und Erdgeschichte eines Maardorfes.",
+      "time": "13:00",
+      "status": "confirmed"
+    },
+    {
       "id": "rossbach-bleckhausen-2027-01-09",
       "title": "Wanderung Roßbach und Wacholderheide Bleckhausen",
       "start": "2027-01-09",
@@ -323,6 +311,18 @@
       "category": "Wanderung",
       "url": "https://www.gerolsteiner-land.de/veranstaltungen?listpos=4",
       "description": "Wanderung über Kahlenberg und Zilsdorf mit Einkehr; Anmeldung erforderlich.",
+      "time": "13:30",
+      "status": "confirmed"
+    },
+    {
+      "id": "vulkanismus-bad-bertrich-2027-01-09",
+      "title": "Vulkanismus trifft Neuzeit",
+      "start": "2027-01-09",
+      "end": "2027-01-09",
+      "location": "Bad Bertrich, Tourist-Info",
+      "category": "Wanderung",
+      "url": "https://www.geopark-vulkaneifel.de/images/prospekte/erlebnisprogramm2026-web.pdf#page=11",
+      "description": "Geführter Rundgang durch die Vulkanlandschaft. Anmeldung empfohlen.",
       "time": "13:30",
       "status": "confirmed"
     },
@@ -399,6 +399,18 @@
       "status": "confirmed"
     },
     {
+      "id": "kinderkarneval-manderscheid-2027-01-30",
+      "title": "Kinder-Karneval",
+      "start": "2027-01-30",
+      "end": "2027-01-30",
+      "location": "Manderscheid, Kurhaus",
+      "category": "Karneval",
+      "url": "https://www.gesundland-vulkaneifel.de/veranstaltungen/veranstaltungskalender?listpos=11",
+      "description": "Karnevalsveranstaltung für Kinder.",
+      "time": "",
+      "status": "confirmed"
+    },
+    {
       "id": "sternegucken-hoher-list-2027-01-30",
       "title": "Sternegucken am Hohen List",
       "start": "2027-01-30",
@@ -408,6 +420,18 @@
       "url": "https://www.rlp-tourismus.com/en/veranstaltung-1/sternegucken-im-winterhalbjahr-hohe/event.html",
       "description": "Beobachtungsabend mit Teleskopen, bei ungünstigem Wetter alternatives Programm. Anmeldung erforderlich; Eintritt und Verfügbarkeit vorab prüfen.",
       "time": "20:00",
+      "status": "confirmed"
+    },
+    {
+      "id": "karnevalsumzug-manderscheid-2027-01-31",
+      "title": "Karnevalsumzug",
+      "start": "2027-01-31",
+      "end": "2027-01-31",
+      "location": "Manderscheid",
+      "category": "Karneval",
+      "url": "https://www.gesundland-vulkaneifel.de/veranstaltungen/veranstaltungskalender?listpos=11",
+      "description": "Karnevalsumzug durch Manderscheid.",
+      "time": "",
       "status": "confirmed"
     },
     {
@@ -695,6 +719,18 @@
       "category": "Motorsport",
       "url": "https://www.nuerburgring.de/news/nuerburgring-gibt-ausblick-auf-den-jahreskalender-2027",
       "description": "Historischer Motorsport.",
+      "time": "",
+      "status": "confirmed"
+    },
+    {
+      "id": "kerzenschein-konzert-darscheid-2027-08-14",
+      "title": "Kerzenschein-Konzert",
+      "start": "2027-08-14",
+      "end": "2027-08-14",
+      "location": "Darscheid",
+      "category": "Musik",
+      "url": "https://www.theaterfestspiele.de/",
+      "description": "Konzert der Theaterfestspiele Vulkaneifel.",
       "time": "",
       "status": "confirmed"
     },
