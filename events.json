@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updatedAt": "2026-12-28T06:22:50Z",
+  "updatedAt": "2026-12-29T06:08:28Z",
   "events": [
     {
       "id": "wichtelpfad-ulmen-2026-11-28",
@@ -37,18 +37,6 @@
       "description": "Sonderöffnung während der Weihnachtsferien.",
       "time": "13:00–16:30",
       "status": "confirmed"
-    },
-    {
-      "id": "fackelwanderung-stadtkyll-2026-12-28",
-      "title": "Fackelwanderung Stadtkyll",
-      "start": "2026-12-28",
-      "end": "2026-12-28",
-      "location": "Stadtkyll, Kirchplatz",
-      "category": "Familie",
-      "url": "https://www.gerolsteiner-land.de/veranstaltungen/wunderbare-winterwelt",
-      "description": "Familienfreundliche Winterwanderung; unterschiedliche Zeitangaben – bitte Beginn beim Veranstalter prüfen.",
-      "time": "",
-      "status": "check"
     },
     {
       "id": "dolomiten-winter-2026-12-29",
@@ -255,6 +243,18 @@
       "status": "confirmed"
     },
     {
+      "id": "karneval-brandscheid-2027-01-09",
+      "title": "Karnevalsparty Brandscheid",
+      "start": "2027-01-09",
+      "end": "2027-01-09",
+      "location": "Brandscheid",
+      "category": "Karneval",
+      "url": "https://www.eifel.info/eifel-erleben/veranstaltungen?listpos=9",
+      "description": "Tanzprogramm und anschließende Party.",
+      "time": "",
+      "status": "confirmed"
+    },
+    {
       "id": "wochenmarkt-gerolstein-2027-01-09",
       "title": "Gerolsteiner Frische- und Bauernmarkt",
       "start": "2027-01-09",
@@ -351,6 +351,18 @@
       "status": "confirmed"
     },
     {
+      "id": "achtsamkeit-kleine-kyll-2027-01-10",
+      "title": "Wanderung auf dem Achtsamkeits-Pfad Kleine Kyll",
+      "start": "2027-01-10",
+      "end": "2027-01-10",
+      "location": "Manderscheid",
+      "category": "Wanderung",
+      "url": "https://www.eifel.info/eifel-erleben/veranstaltungen?listpos=10",
+      "description": "Geführtes Naturerlebnis mit Achtsamkeitsübungen.",
+      "time": "",
+      "status": "confirmed"
+    },
+    {
       "id": "keltenpfad-2027-01-10",
       "title": "Spurensuche auf dem Keltenpfad",
       "start": "2027-01-10",
@@ -360,6 +372,18 @@
       "url": "https://www.gerolsteiner-land.de/veranstaltungen?listpos=3",
       "description": "Geführte Natur- und Geschichtswanderung; Anmeldung erforderlich.",
       "time": "10:30",
+      "status": "confirmed"
+    },
+    {
+      "id": "neujahrskonzert-pruem-2027-01-12",
+      "title": "Neujahrskonzert",
+      "start": "2027-01-12",
+      "end": "2027-01-12",
+      "location": "Prüm",
+      "category": "Musik",
+      "url": "https://www.eifel.info/eifel-erleben/veranstaltungen?listpos=9",
+      "description": "Konzert mit dem Bundespolizeiorchester Hannover.",
+      "time": "",
       "status": "confirmed"
     },
     {
@@ -471,6 +495,18 @@
       "status": "confirmed"
     },
     {
+      "id": "lesung-vulkanhof-2027-02-27",
+      "title": "Lesung mit Eveline Lemke",
+      "start": "2027-02-27",
+      "end": "2027-02-27",
+      "location": "Gillenfeld, Vulkanhof",
+      "category": "Kultur",
+      "url": "https://www.gesundland-vulkaneifel.de/veranstaltungen/veranstaltungskalender?listpos=10",
+      "description": "Lesung zum Thema Mit Sicherheit Ahrtal.",
+      "time": "",
+      "status": "confirmed"
+    },
+    {
       "id": "sternegucken-hoher-list-2027-02-27",
       "title": "Sternegucken am Hohen List",
       "start": "2027-02-27",
@@ -492,6 +528,18 @@
       "url": "https://www.rlp-tourismus.com/en/veranstaltung-1/sternegucken-im-winterhalbjahr-hohe/event.html",
       "description": "Beobachtungsabend mit Teleskopen, bei ungünstigem Wetter alternatives Programm. Anmeldung erforderlich; Eintritt und Verfügbarkeit vorab prüfen.",
       "time": "20:00",
+      "status": "confirmed"
+    },
+    {
+      "id": "kindergesundheit-daun-2027-03-11",
+      "title": "Vortrag zur Kindergesundheit",
+      "start": "2027-03-11",
+      "end": "2027-03-11",
+      "location": "Daun, Junior Uni",
+      "category": "Kultur",
+      "url": "https://www.gesundland-vulkaneifel.de/veranstaltungen/veranstaltungskalender?listpos=10",
+      "description": "Öffentliche Vortragsreihe zur Gesundheit von Kindern.",
+      "time": "",
       "status": "confirmed"
     },
     {
