@@ -1,8 +1,8 @@
 'use strict';
 // Scoped to this GitHub Pages project. Never removes other projects' caches.
 const PREFIX='pelm-entdecken-';
-const CACHE=PREFIX+'v1.2.0';
-const FILES=['./','./index.html','./manifest.webmanifest','./icon-192.png','./icon-512.png','./icon-180.png','./calendar.js','./calendar.css'];
+const CACHE=PREFIX+'v1.3.0';
+const FILES=['./','./index.html','./manifest.webmanifest','./icon-192.png','./icon-512.png','./icon-180.png','./calendar.js','./calendar.css','./eifel-anker-mark.svg','./eifel-anker-logo.svg'];
 self.addEventListener('install',event=>{
   event.waitUntil(caches.open(CACHE).then(cache=>cache.addAll(FILES)).then(()=>self.skipWaiting()));
 });
