@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updatedAt": "2026-12-29T06:08:28Z",
+  "updatedAt": "2026-12-30T06:35:39Z",
   "events": [
     {
       "id": "wichtelpfad-ulmen-2026-11-28",
@@ -39,39 +39,15 @@
       "status": "confirmed"
     },
     {
-      "id": "dolomiten-winter-2026-12-29",
-      "title": "Winterwanderung Gerolsteiner Dolomiten",
-      "start": "2026-12-29",
-      "end": "2026-12-29",
-      "location": "Gerolstein, Seehotel am Stausee",
-      "category": "Wanderung",
-      "url": "https://www.gerolsteiner-land.de/events/winterliche-erlebniswanderung-um-die-gerolsteiner-dolomiten",
-      "description": "Geführte Rundwanderung in der Dolomitenlandschaft mit Einkehr.",
-      "time": "11:00",
-      "status": "confirmed"
-    },
-    {
-      "id": "ziegenkaese-gillenfeld-2026-12-29",
-      "title": "Hautnah von der Ziege zum Käse",
-      "start": "2026-12-29",
-      "end": "2026-12-29",
-      "location": "Gillenfeld",
-      "category": "Familie",
-      "url": "https://www.ulmen.de/aktuelles/vulkanecho/2026/727-51-2026.pdf?cid=2mz7#page=15",
-      "description": "Einblick in nachhaltige Landnutzung und Käseherstellung.",
-      "time": "15:00",
-      "status": "confirmed"
-    },
-    {
-      "id": "nachtwaechter-kerpen-2026-12-29",
-      "title": "Mit dem Nachtwächter durch Kerpen",
-      "start": "2026-12-29",
-      "end": "2026-12-29",
-      "location": "Kerpen",
+      "id": "dinner-for-one-darscheid-2026-12-30",
+      "title": "Dinner for One",
+      "start": "2026-12-30",
+      "end": "2026-12-30",
+      "location": "Darscheid",
       "category": "Kultur",
-      "url": "https://www.gerolsteiner-land.de/veranstaltungen/wunderbare-winterwelt",
-      "description": "Laternenführung durch den alten Ortskern. Anmeldung erforderlich.",
-      "time": "18:00",
+      "url": "https://www.theaterfestspiele.de/",
+      "description": "Theateraufführung zum Jahreswechsel.",
+      "time": "",
       "status": "confirmed"
     },
     {
@@ -84,6 +60,18 @@
       "url": "https://www.gerolsteiner-land.de/veranstaltungen/wunderbare-winterwelt",
       "description": "Kirchenführung mit Mosaiken und Geschichte.",
       "time": "15:00",
+      "status": "confirmed"
+    },
+    {
+      "id": "dinner-for-one-darscheid-2026-12-31",
+      "title": "Dinner for One",
+      "start": "2026-12-31",
+      "end": "2026-12-31",
+      "location": "Darscheid",
+      "category": "Kultur",
+      "url": "https://www.theaterfestspiele.de/",
+      "description": "Theateraufführung zum Jahreswechsel.",
+      "time": "",
       "status": "confirmed"
     },
     {
@@ -397,6 +385,18 @@
       "description": "Regeltermin: zweiter Mittwoch im Monat. Einzeltermin vorab prüfen.",
       "time": "09:00–13:00",
       "status": "check"
+    },
+    {
+      "id": "galasitzung-adenau-2027-01-16",
+      "title": "Galasitzung der KG Rot-Weiß Adenau",
+      "start": "2027-01-16",
+      "end": "2027-01-16",
+      "location": "Adenau, Hocheifelhalle",
+      "category": "Karneval",
+      "url": "https://www.eifel.info/eifel-erleben/veranstaltungen?listpos=17",
+      "description": "Karnevalistische Galasitzung mit Bühnenprogramm.",
+      "time": "",
+      "status": "confirmed"
     },
     {
       "id": "sternegucken-hoher-list-2027-01-16",
