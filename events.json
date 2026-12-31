@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updatedAt": "2026-12-30T06:35:39Z",
+  "updatedAt": "2026-12-31T06:16:14Z",
   "events": [
     {
       "id": "wichtelpfad-ulmen-2026-11-28",
@@ -36,30 +36,6 @@
       "url": "https://www.vulkaneifel.de/aktuelles/pressemitteilungen/2026/dezember/sonderoeffnungszeiten-zum-jahreswechsel-im-eifel-vulkanmuseum-daun/",
       "description": "Sonderöffnung während der Weihnachtsferien.",
       "time": "13:00–16:30",
-      "status": "confirmed"
-    },
-    {
-      "id": "dinner-for-one-darscheid-2026-12-30",
-      "title": "Dinner for One",
-      "start": "2026-12-30",
-      "end": "2026-12-30",
-      "location": "Darscheid",
-      "category": "Kultur",
-      "url": "https://www.theaterfestspiele.de/",
-      "description": "Theateraufführung zum Jahreswechsel.",
-      "time": "",
-      "status": "confirmed"
-    },
-    {
-      "id": "erloeserkirche-2026-12-30",
-      "title": "Führung Erlöserkirche und Villa Sarabodis",
-      "start": "2026-12-30",
-      "end": "2026-12-30",
-      "location": "Gerolstein",
-      "category": "Kultur",
-      "url": "https://www.gerolsteiner-land.de/veranstaltungen/wunderbare-winterwelt",
-      "description": "Kirchenführung mit Mosaiken und Geschichte.",
-      "time": "15:00",
       "status": "confirmed"
     },
     {
@@ -387,6 +363,18 @@
       "status": "check"
     },
     {
+      "id": "asia-sushi-schoenbach-2027-01-15",
+      "title": "Asia-Sushi-Woche",
+      "start": "2027-01-15",
+      "end": "2027-01-18",
+      "location": "Schönbach, Landgasthaus Zum Kreuzberg",
+      "category": "Kulinarisch",
+      "url": "https://www.gesundland-vulkaneifel.de/veranstaltungen/veranstaltungskalender?listpos=10",
+      "description": "Kulinarische Aktionswoche mit asiatischen Gerichten und Sushi, jeweils ab 18:30 Uhr.",
+      "time": "18:30",
+      "status": "confirmed"
+    },
+    {
       "id": "galasitzung-adenau-2027-01-16",
       "title": "Galasitzung der KG Rot-Weiß Adenau",
       "start": "2027-01-16",
@@ -468,6 +456,18 @@
       "url": "https://www.rlp-tourismus.com/en/veranstaltung-1/sternegucken-im-winterhalbjahr-hohe/event.html",
       "description": "Beobachtungsabend mit Teleskopen, bei ungünstigem Wetter alternatives Programm. Anmeldung erforderlich; Eintritt und Verfügbarkeit vorab prüfen.",
       "time": "20:00",
+      "status": "confirmed"
+    },
+    {
+      "id": "valentinswoche-schoenbach-2027-02-12",
+      "title": "Valentinswoche",
+      "start": "2027-02-12",
+      "end": "2027-02-15",
+      "location": "Schönbach, Landgasthaus Zum Kreuzberg",
+      "category": "Kulinarisch",
+      "url": "https://www.gesundland-vulkaneifel.de/veranstaltungen/veranstaltungskalender?listpos=10",
+      "description": "Kulinarische Aktion rund um den Valentinstag im Landgasthaus.",
+      "time": "",
       "status": "confirmed"
     },
     {
