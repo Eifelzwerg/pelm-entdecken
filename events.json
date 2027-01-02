@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updatedAt": "2027-01-01T06:53:55Z",
+  "updatedAt": "2027-01-02T06:10:05Z",
   "events": [
     {
       "id": "wichtelpfad-ulmen-2026-11-28",
@@ -24,18 +24,6 @@
       "url": "https://www.gesundland-vulkaneifel.de/events/krippenweg-lutzerath-driesch",
       "description": "Spaziergang zu rund 50 von Einheimischen gestalteten Krippen; Wegplan bei der Tourist-Information erhältlich. Wetter und Wegezustand beachten.",
       "time": "",
-      "status": "confirmed"
-    },
-    {
-      "id": "neujahr-gerolstein-2027-01-01",
-      "title": "19. Gerolsteiner Neujahrs-Salutschießen und Wanderung",
-      "start": "2027-01-01",
-      "end": "2027-01-01",
-      "location": "Gerolstein, Brunnenplatz",
-      "category": "Tradition",
-      "url": "https://www.gerolsteiner-land.de/events/9-gerolsteiner-neujahrs-salutschiessen",
-      "description": "Wanderung ab Brunnenplatz um 10 Uhr, Neujahrsgruß um 11:45 Uhr und traditioneller Salut um 12 Uhr an der Löwenburg.",
-      "time": "10:00",
       "status": "confirmed"
     },
     {
@@ -112,13 +100,13 @@
     },
     {
       "id": "erloeserkirche-2027-01-02",
-      "title": "Führung Erlöserkirche",
+      "title": "Winterliche Führung Erlöserkirche und Villa Sarabodis",
       "start": "2027-01-02",
       "end": "2027-01-02",
       "location": "Gerolstein",
       "category": "Kultur",
       "url": "https://www.gerolsteiner-land.de/veranstaltungen/wunderbare-winterwelt",
-      "description": "Winterliche Kirchenführung.",
+      "description": "Winterliche Führung durch Kirche und römische Villa.",
       "time": "15:00",
       "status": "confirmed"
     },
@@ -159,6 +147,18 @@
       "status": "confirmed"
     },
     {
+      "id": "gluehweinwanderung-hillesheim-2027-01-03",
+      "title": "Glühweinwanderung zum Jahresauftakt",
+      "start": "2027-01-03",
+      "end": "2027-01-03",
+      "location": "Hillesheim, Markt- und Messehalle",
+      "category": "Wanderung",
+      "url": "https://www.gerolsteiner-land.de/veranstaltungen?listpos=5",
+      "description": "Geführte Wanderung des Eifelvereins über 7,5 km mit anschließendem gemütlichem Ausklang.",
+      "time": "13:00",
+      "status": "confirmed"
+    },
+    {
       "id": "lavakerze-manderscheid-2027-01-05",
       "title": "Eifeler Lavakerze selber gießen",
       "start": "2027-01-05",
@@ -168,6 +168,30 @@
       "url": "https://www.geopark-vulkaneifel.de/images/prospekte/erlebnisprogramm2026-web.pdf#page=11",
       "description": "Kreatives Erlebnis zur Herstellung einer Lavakerze.",
       "time": "15:00",
+      "status": "confirmed"
+    },
+    {
+      "id": "erloeserkirche-2027-01-06",
+      "title": "Führung Erlöserkirche und Villa Sarabodis",
+      "start": "2027-01-06",
+      "end": "2027-01-06",
+      "location": "Gerolstein",
+      "category": "Kultur",
+      "url": "https://www.gerolsteiner-land.de/veranstaltungen?listpos=5",
+      "description": "Besichtigung der Kirche und der römischen Villa.",
+      "time": "15:00",
+      "status": "confirmed"
+    },
+    {
+      "id": "wochenmarkt-hillesheim-2027-01-07",
+      "title": "Hillesheimer Wochenmarkt",
+      "start": "2027-01-07",
+      "end": "2027-01-07",
+      "location": "Hillesheim",
+      "category": "Markt",
+      "url": "https://www.gerolsteiner-land.de/veranstaltungen?listpos=5",
+      "description": "Markt mit Lebensmitteln, Kleidung und Haushaltswaren. Wetterbedingte Änderungen möglich.",
+      "time": "07:00",
       "status": "confirmed"
     },
     {
@@ -372,6 +396,30 @@
       "url": "https://www.eifel.info/eifel-erleben/veranstaltungen?listpos=17",
       "description": "Karnevalistische Galasitzung mit Bühnenprogramm.",
       "time": "",
+      "status": "confirmed"
+    },
+    {
+      "id": "wochenmarkt-gerolstein-2027-01-16",
+      "title": "Gerolsteiner Frische- und Bauernmarkt",
+      "start": "2027-01-16",
+      "end": "2027-01-16",
+      "location": "Gerolstein, Parkplatz P4 an der Rodenbäckerei",
+      "category": "Markt",
+      "url": "https://www.gerolsteiner-land.de/veranstaltungen?listpos=3",
+      "description": "Wochenmarkt mit regionalen Lebensmitteln. Wetterbedingte Änderungen möglich.",
+      "time": "08:00",
+      "status": "confirmed"
+    },
+    {
+      "id": "drachentoeter-roth-2027-01-16",
+      "title": "Der Drachentöter von Roth – Naturerlebnis",
+      "start": "2027-01-16",
+      "end": "2027-01-16",
+      "location": "Roth bei Gerolstein, Sportplatz",
+      "category": "Wanderung",
+      "url": "https://www.gerolsteiner-land.de/veranstaltungen?listpos=3",
+      "description": "Geführtes Naturerlebnis mit Geschichten und Gedichten; Anmeldung erforderlich.",
+      "time": "10:00",
       "status": "confirmed"
     },
     {
